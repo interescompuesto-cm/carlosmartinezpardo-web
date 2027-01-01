@@ -12,8 +12,8 @@
       var d=new FormData(f);d.set('EMAIL',v);
       fetch(f.action,{method:'POST',body:d}).then(function(r){return r.json().catch(function(){return{success:r.ok};});}).then(function(r){
         if(r&&r.success){f.classList.add('nl-done');m.textContent=T.ok;}
-        else m.textContent=T.no;
-      }).catch(function(){m.textContent=T.no;}).finally(function(){b.disabled=false;b.textContent=t;});
+        else m.textContent=(!en&&r&&r.errors&&r.errors.EMAIL)||T.no;
+      }).catch(function(){f.submit();}).finally(function(){b.disabled=false;b.textContent=t;});
     });
   });
   document.querySelectorAll('[data-copia]').forEach(function(b){

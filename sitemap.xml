@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.carlosmartinezpardo.com/</loc></url>
-  <url><loc>https://www.carlosmartinezpardo.com/prensa/</loc></url>
-  <url><loc>https://www.carlosmartinezpardo.com/en/</loc></url>
-  <url><loc>https://www.carlosmartinezpardo.com/en/press/</loc></url>
-  <url><loc>https://www.carlosmartinezpardo.com/legal/aviso-legal</loc></url>
-  <url><loc>https://www.carlosmartinezpardo.com/legal/privacidad</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.carlosmartinezpardo.com/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.carlosmartinezpardo.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.carlosmartinezpardo.com/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.carlosmartinezpardo.com/"/></url>
+  <url><loc>https://www.carlosmartinezpardo.com/en/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.carlosmartinezpardo.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.carlosmartinezpardo.com/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.carlosmartinezpardo.com/"/></url>
+  <url><loc>https://www.carlosmartinezpardo.com/prensa/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.carlosmartinezpardo.com/prensa/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.carlosmartinezpardo.com/en/press/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.carlosmartinezpardo.com/prensa/"/></url>
+  <url><loc>https://www.carlosmartinezpardo.com/en/press/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.carlosmartinezpardo.com/prensa/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.carlosmartinezpardo.com/en/press/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.carlosmartinezpardo.com/prensa/"/></url>
 </urlset>
