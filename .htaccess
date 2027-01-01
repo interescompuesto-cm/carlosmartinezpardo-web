@@ -4,3 +4,6 @@ ErrorDocument 404 /404.html
 RewriteEngine On
 # Simulador retirado
 RewriteRule ^simula-tu-futuro/?$ / [R=301,L]
+# Consultoría retirada
+RewriteRule ^trabaja-conmigo(/.*)?$ / [R=301,L]
+RewriteRule ^portada-anterior(/.*)?$ / [R=301,L]
