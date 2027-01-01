@@ -1,9 +1,9 @@
 # carlosmartinezpardo.com
 
-Web estática (HTML + CSS), publicada con IONOS Deploy Now.
+Web estática (HTML + CSS). El dominio apunta a GitHub Pages.
 
-- `index.html` — portada de captación (carta de Interés Compuesto + formulario de Brevo)
-- `sobre-mi/`, `videos/`, `newsletter/`, `legal/` — copia de la web anterior
-- `portada-anterior/` — la portada antigua, guardada como referencia (no indexada)
-- `assets/carta.css` — estilos de la portada y menú móvil; `_next/static/` — estilos y tipografías originales
-- `img/` — fotos
+- `index.html` y `en/`: portada en español e inglés
+- `prensa/` y `en/press/`: bio, fotos y temas
+- `legal/`: aviso legal, condiciones, privacidad y cookies
+- `sobre-mi/`, `videos/`, `newsletter/` y otras rutas antiguas: redirecciones
+- `assets/`: estilos, tipografías, fotos y el formulario
