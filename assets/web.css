@@ -21,6 +21,7 @@ h1 span{display:block}
 .bloque{display:flex;flex-wrap:wrap;gap:32px 64px;padding:var(--aire) var(--lado) 0}
 .bloque>:first-child{flex:1 1 280px;min-width:0}.bloque>:last-child{flex:2 1 480px;min-width:0}
 h2{margin:0;font:400 clamp(34px,3.4vw,50px)/1.1 "Source Serif 4",Georgia,serif}
+h2 small{display:block;margin-bottom:8px;font:400 18px/1.4 Barlow,sans-serif;color:var(--suave)}
 .grande{margin:0;font:400 clamp(26px,2.8vw,40px)/1.28 "Source Serif 4",Georgia,serif}
 .texto{margin-top:32px;max-width:620px}.texto p{margin:0 0 18px}.texto p:last-child{margin:0}
 .ancha{width:100%;height:clamp(280px,50vw,760px);margin-top:var(--aire);object-fit:cover;object-position:50% 35%;filter:grayscale(1)}
