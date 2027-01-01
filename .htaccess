@@ -7,3 +7,7 @@ RewriteRule ^simula-tu-futuro/?$ / [R=301,L]
 # Consultoría retirada
 RewriteRule ^trabaja-conmigo(/.*)?$ / [R=301,L]
 RewriteRule ^portada-anterior(/.*)?$ / [R=301,L]
+# Web nueva: una sola página, con anclas
+RewriteRule ^sobre-mi/?$ /#sobre-mi [R=301,NE,L]
+RewriteRule ^newsletter/?$ /#newsletter [R=301,NE,L]
+RewriteRule ^videos/?$ / [R=301,L]
