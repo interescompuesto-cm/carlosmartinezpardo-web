@@ -67,8 +67,9 @@ footer div{display:flex;flex-wrap:wrap;gap:8px 24px}
 .carta p.pista{margin:28px 0 0;max-width:24em;font:400 clamp(21px,1.8vw,26px)/1.4 "Source Serif 4",Georgia,serif}.carta p.pista+p.pista{margin-top:14px}
 .carta img{flex:2 1 340px;width:0;min-width:0;height:auto;min-height:440px;object-fit:cover;object-position:62% 0;filter:grayscale(1) contrast(1.05)}
 .nav .firma{margin-right:auto}
+.nav{align-items:center}.nav a.boton{padding:5px 16px;border:1px solid var(--tinta);border-radius:999px}.nav a.boton:hover{background:var(--tinta);color:var(--fondo);text-decoration:none}
+@media (max-width:430px){.nav{column-gap:11px;font-size:14px}.nav a.boton{padding:5px 10px}}
 .aviso{display:flex;flex-wrap:wrap;align-items:flex-end;gap:20px 64px;margin:var(--aire) var(--lado) 0;padding:clamp(28px,3vw,44px) 0;border-top:1px solid var(--tinta);border-bottom:1px solid var(--tinta)}
 .aviso>p{flex:1 1 320px;margin:0;font:400 clamp(24px,2.3vw,34px)/1.25 "Source Serif 4",Georgia,serif}
 .aviso form{flex:1 1 400px;min-width:0;max-width:none;margin:0}
-.nav{align-items:center}.nav a.boton{padding:5px 16px;border:1px solid var(--tinta);border-radius:999px}.nav a.boton:hover{background:var(--tinta);color:var(--fondo);text-decoration:none}
-@media (max-width:430px){.nav{column-gap:11px;font-size:14px}.nav a.boton{padding:5px 10px}}
+.nl-form .acepto{display:flex;gap:10px;align-items:flex-start;margin:18px 0 0;font:400 16px/1.45 Barlow,sans-serif;color:var(--tinta);cursor:pointer}.acepto input{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:var(--tinta);cursor:pointer}
