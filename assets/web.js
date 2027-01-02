@@ -11,7 +11,7 @@
       if(f.dataset.prueba){m.textContent=f.dataset.prueba;return;}
       var t=b.textContent;b.disabled=true;b.textContent=T.va;
       var d=new FormData(f);d.set('EMAIL',v);
-      fetch(f.action,{method:'POST',body:d}).then(function(r){return r.json().catch(function(){return{success:r.ok};});}).then(function(r){
+      fetch(f.action+'?isAjax=1',{method:'POST',body:d}).then(function(r){return r.json().catch(function(){return{success:r.ok};});}).then(function(r){
         if(r&&r.success){if(f.dataset.gracias){location.href=f.dataset.gracias;return;}f.classList.add('nl-done');m.textContent=T.ok;}
         else m.textContent=(!en&&r&&r.errors&&r.errors.EMAIL)||T.no;
       }).catch(function(){f.submit();}).finally(function(){b.disabled=false;b.textContent=t;});
