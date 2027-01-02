@@ -9,5 +9,4 @@ RewriteRule ^trabaja-conmigo(/.*)?$ / [R=301,L]
 RewriteRule ^portada-anterior(/.*)?$ / [R=301,L]
 # Web nueva: una sola página, con anclas
 RewriteRule ^sobre-mi/?$ /#sobre-mi [R=301,NE,L]
-RewriteRule ^newsletter/?$ /#newsletter [R=301,NE,L]
 RewriteRule ^videos/?$ https://www.youtube.com/@cmartinezpardo [R=301,L]
